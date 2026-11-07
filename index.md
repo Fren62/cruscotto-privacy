@@ -1,0 +1,54 @@
+---
+layout: default
+title: Privacy – Cruscotto / Glovebox
+---
+
+# Informativa sulla privacy – Cruscotto / Glovebox
+
+Ultimo aggiornamento: 7 novembre 2026
+Sviluppatore: Francesco Ricci – fren62lol@gmail.com
+
+## In breve
+Cruscotto (in altre lingue: Glovebox) **non raccoglie, non invia e non condivide** alcun dato personale. Tutto quello che inserisci resta sul tuo telefono. L'app non ha account, non ha pubblicità, non usa servizi di analisi o di segnalazione errori e non richiede l'accesso a Internet.
+
+## Dati che l'app tratta (solo sul dispositivo)
+- **Registrazioni** di veicoli, rifornimenti e ricariche, manutenzioni, spese e viaggi, con le note e le foto delle ricevute che scegli di aggiungere. Sono salvate in un database privato dell'app.
+- **Posizione**, solo se attivi la registrazione dei viaggi con GPS: l'app calcola la distanza e, se lo permetti, i luoghi di partenza e arrivo. I dati restano sul telefono e non vengono inviati.
+- **Bluetooth**: l'app legge il nome e lo stato dei dispositivi collegati solo per avviare e fermare in automatico un viaggio quando ti colleghi all'auto che hai scelto.
+- **Notifiche** per promemoria, viaggi in corso e backup.
+
+## Backup ed esportazione
+Puoi esportare i dati (ZIP, CSV, PDF) o attivare il backup automatico in una cartella che scegli tu, anche su un servizio cloud (per esempio Google Drive). In quel caso il file è salvato da quel servizio, con le sue regole, e non da noi. Lo sviluppatore non riceve mai i tuoi file.
+
+## Condivisione
+Non vendiamo né condividiamo dati con terzi. L'app non contiene librerie di terze parti che inviano dati.
+
+## Conservazione ed eliminazione
+I dati restano sul telefono finché non li elimini, non cancelli i dati dell'app o non la disinstalli: la disinstallazione li elimina. I backup che hai creato altrove restano dove li hai salvati e li gestisci tu.
+
+## Permessi richiesti
+Posizione (anche in background, per i viaggi automatici), Bluetooth, notifiche, esecuzione all'avvio (per ripristinare i promemoria) e fotocamera/galleria quando aggiungi una foto. Puoi revocarli quando vuoi dalle impostazioni di Android.
+
+## Bambini
+L'app è pensata per persone dai 18 anni in su.
+
+## Contatti
+Per domande scrivi a fren62lol@gmail.com.
+
+---
+
+# Privacy policy – Glovebox (English)
+
+Last updated: 7 November 2026
+Developer: Francesco Ricci – fren62lol@gmail.com
+
+**Glovebox (Cruscotto in Italian) does not collect, transmit or share any personal data.** Everything you enter (vehicles, fuel or charging entries, maintenance, expenses, trips, notes and receipt photos) stays on your device in a private app database. The app has no accounts, no ads, no analytics or crash reporting, and does not use the internet.
+
+- **Location** is used only if you turn on GPS trip recording, to compute distance and, optionally, start and end places. It never leaves your device.
+- **Bluetooth** device names and connection status are read only to start or stop a trip automatically when you connect to the car you chose.
+- **Backups and exports** (ZIP, CSV, PDF) are saved to a folder you choose, which may be a cloud service such as Google Drive. In that case the file is handled by that service under its own terms. The developer never receives your files.
+- **Retention:** data stays on your device until you delete it, clear the app data or uninstall the app.
+- **Permissions** (location, background location, Bluetooth, notifications, run at startup, camera/gallery) can be revoked at any time in Android settings.
+- The app is intended for people aged 18 and over.
+
+Contact: fren62lol@gmail.com
