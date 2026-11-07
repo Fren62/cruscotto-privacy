@@ -20,6 +20,9 @@ Cruscotto (in altre lingue: Glovebox) **non raccoglie, non invia e non condivide
 ## Backup ed esportazione
 Puoi esportare i dati (ZIP, CSV, PDF) o attivare il backup automatico in una cartella che scegli tu, anche su un servizio cloud (per esempio Google Drive). In quel caso il file è salvato da quel servizio, con le sue regole, e non da noi. Lo sviluppatore non riceve mai i tuoi file.
 
+## Acquisti
+L'app è gratuita e offre un acquisto opzionale "Cruscotto Pro" (pagamento unico). L'acquisto è gestito interamente da Google Play: noi non riceviamo né conserviamo dati di pagamento. L'app controlla solo, sul telefono, se Pro è stato acquistato.
+
 ## Condivisione
 Non vendiamo né condividiamo dati con terzi. L'app non contiene librerie di terze parti che inviano dati.
 
@@ -47,6 +50,7 @@ Developer: Francesco Ricci – fren62lol@gmail.com
 - **Location** is used only if you turn on GPS trip recording, to compute distance and, optionally, start and end places. It never leaves your device.
 - **Bluetooth** device names and connection status are read only to start or stop a trip automatically when you connect to the car you chose.
 - **Backups and exports** (ZIP, CSV, PDF) are saved to a folder you choose, which may be a cloud service such as Google Drive. In that case the file is handled by that service under its own terms. The developer never receives your files.
+- **Purchases:** the app is free with an optional one-time "Cruscotto Pro" purchase handled entirely by Google Play. We never receive or store payment data; the app only checks on the device whether Pro was purchased.
 - **Retention:** data stays on your device until you delete it, clear the app data or uninstall the app.
 - **Permissions** (location, background location, Bluetooth, notifications, run at startup, camera/gallery) can be revoked at any time in Android settings.
 - The app is intended for people aged 18 and over.
